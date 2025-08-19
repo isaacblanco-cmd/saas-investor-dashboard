@@ -1,0 +1,23 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual envs
+.venv/
+venv/
+
+# Jupyter / local
+.ipynb_checkpoints/
+
+# Data files (avoid committing private spreadsheets)
+*.xlsx
+*.xls
+*.csv
+
+# Streamlit
+.streamlit/
